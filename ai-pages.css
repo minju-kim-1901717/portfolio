@@ -39,3 +39,24 @@
 .tangry-case .case-next-links a{border-color:#c87c43}
 .tangry-case .case-footer{border-color:#574438;color:#cbb6a8}
 @media(max-width:700px){.tangry-case .case-hero-visual{width:100%}.tangry-case .case-hero-visual img{object-position:61% center}.tangry-case .case-hero:before{background:linear-gradient(90deg,#1c1714eb 0%,#1c1714bf 42%,#1c17145a),linear-gradient(0deg,#1c1714 0%,transparent 32%)}.tangry-case .product-primary img{max-height:520px}}
+
+/* TANGRY: lighter ending rhythm */
+.tangry-storyboard{padding:105px 0 112px;background:#fffaf6}
+.tangry-story-head{display:flex;justify-content:space-between;align-items:end;gap:8%;margin:52px 0 34px}
+.tangry-story-head h2{font-size:clamp(44px,5.2vw,78px);font-weight:740;letter-spacing:-.075em;line-height:1;margin:0}
+.tangry-story-head h2 em{font-style:normal;color:var(--tangry-orange)}
+.tangry-story-head p{width:min(330px,100%);margin:0;color:#7b6a5e;font-size:13px;line-height:1.8}
+.tangry-story-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.tangry-story-strip figure{min-width:0}
+.tangry-story-strip img{aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+.tangry-story-strip figcaption{display:flex;justify-content:space-between;gap:8px;margin-top:10px;font-size:8px;letter-spacing:.14em;font-weight:800;color:#8d6a54}
+.tangry-story-strip figcaption span{color:var(--tangry-orange)}
+.tangry-workflow{padding:76px 0 88px;background:#f4eee8}
+.tangry-workflow-bar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:42px;padding:24px 0;border-top:1px solid #d9cabc;border-bottom:1px solid #d9cabc}
+.tangry-workflow-bar div{display:flex;align-items:baseline;gap:9px;white-space:nowrap}
+.tangry-workflow-bar span{font-size:9px;color:var(--tangry-orange);font-weight:800;letter-spacing:.12em}
+.tangry-workflow-bar strong{font-size:17px;letter-spacing:-.04em}
+.tangry-workflow-bar i{font-style:normal;color:#b49a87;font-size:14px}
+.tangry-workflow-note{margin:18px 0 0;font-size:10px;color:#8c7768;letter-spacing:.04em}
+@media(max-width:900px){.tangry-story-strip{grid-template-columns:repeat(5,220px);overflow-x:auto;padding-bottom:10px;scroll-snap-type:x mandatory}.tangry-story-strip figure{scroll-snap-align:start}.tangry-workflow-bar{overflow-x:auto;justify-content:flex-start;padding-bottom:18px}.tangry-workflow-bar div{min-width:max-content}}
+@media(max-width:700px){.tangry-storyboard{padding:72px 0 78px}.tangry-story-head{display:block;margin:36px 0 24px}.tangry-story-head h2{font-size:clamp(44px,12vw,64px)}.tangry-story-head p{margin-top:16px}.tangry-story-strip{grid-template-columns:repeat(5,70vw)}.tangry-workflow{padding:58px 0 66px}.tangry-workflow-bar{margin-top:30px}.tangry-workflow-bar strong{font-size:15px}}
