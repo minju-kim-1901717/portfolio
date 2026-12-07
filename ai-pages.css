@@ -60,3 +60,6 @@
 .tangry-workflow-note{margin:18px 0 0;font-size:10px;color:#8c7768;letter-spacing:.04em}
 @media(max-width:900px){.tangry-story-strip{grid-template-columns:repeat(5,220px);overflow-x:auto;padding-bottom:10px;scroll-snap-type:x mandatory}.tangry-story-strip figure{scroll-snap-align:start}.tangry-workflow-bar{overflow-x:auto;justify-content:flex-start;padding-bottom:18px}.tangry-workflow-bar div{min-width:max-content}}
 @media(max-width:700px){.tangry-storyboard{padding:72px 0 78px}.tangry-story-head{display:block;margin:36px 0 24px}.tangry-story-head h2{font-size:clamp(44px,12vw,64px)}.tangry-story-head p{margin-top:16px}.tangry-story-strip{grid-template-columns:repeat(5,70vw)}.tangry-workflow{padding:58px 0 66px}.tangry-workflow-bar{margin-top:30px}.tangry-workflow-bar strong{font-size:15px}}
+
+/* TANGRY final film */
+.tangry-film{background:#153244;color:#fff}.tangry-film .film-label{border-color:#4c7182;color:#ffd09a}.tangry-film .film-copy h2 em{color:#ff8a24}.tangry-film .film-copy .film-sub{color:#ffbc72}.tangry-film .film-copy>p:not(.film-sub):not(.section-label){color:#dce9ee}.tangry-film .pill-button{background:#ff8a24;color:#192b31}.tangry-film .pill-button:hover{background:#fff}.tangry-film .film-external{color:#ffd3a2;border-color:#ffd3a2}.tangry-film-cover{background:#1e465b;border-color:#ffffff18}

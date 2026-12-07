@@ -1,5 +1,4 @@
-// NÉTHRA video embeds are created only when clicked to keep the landing page fast.
-// YouTube error 153 may occur when this HTML is opened directly as file://.
+// Video embeds are created only on click to keep project pages fast.
 const caseDialog = document.getElementById('case-video-dialog');
 const caseStage = document.getElementById('case-video-stage');
 let caseReturnFocus = null;
@@ -18,7 +17,7 @@ for(const trigger of document.querySelectorAll('[data-case-video]')){
       const iframe=document.createElement('iframe');
       iframe.referrerPolicy='strict-origin-when-cross-origin';
       iframe.src=`https://www.youtube.com/embed/${id}?autoplay=1&rel=0&playsinline=1&origin=${encodeURIComponent(location.origin)}`;
-      iframe.title='NÉTHRA — AI Beauty Brand Campaign';
+      iframe.title=trigger.getAttribute('data-video-title') || 'Campaign film';
       iframe.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
       iframe.allowFullscreen=true;
       caseStage.append(iframe);
