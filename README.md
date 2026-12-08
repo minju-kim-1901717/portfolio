@@ -79,3 +79,9 @@ git push origin main
 
 ## TANGRY assets
 Actual TANGRY campaign images are stored in `assets/tangry/01.webp` through `10.webp` and are used by `projects/tangry.html` and the AI Creative Lab card.
+
+## v22
+- Replaced all TANGRY project imagery with the latest 10-image set supplied by MINJU KIM.
+- Kept the v21 TANGRY case-study layout and compact ending structure.
+
+- v23: TANGRY final campaign film added (YouTube: zbkWgBcB0ik).
